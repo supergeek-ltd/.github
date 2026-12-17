@@ -13,9 +13,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/supergeek-logo-horizontal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/supergeek-logo-horizontal-light.svg">
-    <img alt="SuperGeek LTD" src="assets/supergeek-logo-horizontal-light.svg" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="./supergeek-logo-horizontal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./supergeek-logo-horizontal-light.svg">
+    <img alt="SuperGeek LTD" src="./supergeek-logo-horizontal-light.svg" width="360">
   </picture>
 </div>
 
